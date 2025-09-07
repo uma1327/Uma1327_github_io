@@ -1,0 +1,184 @@
+<html>
+<html lang="en">  
+<head>  
+  <meta charset="utf-8" />  
+  <meta name="viewport" content="width=device-width,initial-scale=1" />  
+  <title>R. Umamaheswari — Portfolio</title>  
+  <style>  
+    :root{  
+      --dark-bg:#1a1a2e;  
+      --card-bg: rgba(30,30,30,0.85);  
+      --accent:#9b59b6;  
+      --text-light:#f0f0f0;  
+      --text-muted:#bbb;  
+      --radius:12px;  
+      --max-width:1000px;  
+    }*{box-sizing:border-box;}  
+body{margin:0;font-family:'Times New Roman', Times, serif;background:var(--dark-bg);color:var(--text-light);}  
+a{text-decoration:none;color:var(--accent);cursor:pointer;}  
+ 
+header{display:flex;justify-content:center;gap:20px;padding:12px 0;background:rgba(15,15,15,0.95);box-shadow:0 2px 10px rgba(0,0,0,0.5);}  
+header a{color:var(--text-light);font-weight:600;transition:color 0.3s;}  
+header a:hover{color:var(--accent);}  
+ 
+main{display:flex;flex-direction:column;align-items:center;padding:40px 16px;max-width:var(--max-width);margin:0 auto;gap:40px;}  
+.section{width:100%;display:none;}
+.section.active{display:block;}
+.section h2{margin-bottom:12px;font-size:22px;color:var(--accent);}  
+.card, .card2{  
+  background:var(--card-bg);  
+  padding:20px;  
+  border-radius:var(--radius);  
+  box-shadow:0 8px 20px rgba(0,0,0,0.4);  
+  text-align:center;  
+  width:300px;  
+  opacity:0;  
+  transform:translateY(40px);  
+  animation: fadeUp 1s ease forwards;  
+}  
+.card2 {animation-delay:0.3s;}  
+
+img {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-right: 15px;
+}
+
+.card .details {
+  display: flex;
+  flex-direction: column;
+}
+.card .details h3 {
+  margin: 0;
+  font-size: 18px;
+}
+.card .details p {
+  margin: 5px 0 0 0;
+  font-size: 14px;
+  color: #555;
+}
+
+/* certification container */
+.certification-cards {
+  display:flex;
+  justify-content:center;
+  gap:30px;
+  flex-wrap:wrap;
+}
+
+@keyframes fadeUp {
+  to {
+    opacity:1;
+    transform:translateY(0);
+  }
+}
+
+.skills-list, .skill-list{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;}  
+.skill, .skills{background:rgba(155,89,182,0.15);padding:6px 12px;border-radius:999px;font-weight:600;font-size:14px;color:var(--text-light);}  
+ 
+form input, form textarea{width:100%;padding:10px;margin-top:6px;border-radius:8px;border:1px solid rgba(200,200,200,0.2);background:#1a1a1a;color:var(--text-light);font-family:'Times New Roman', Times, serif;}  
+form button{margin-top:12px;font-family:'Times New Roman', Times, serif;}  
+footer{text-align:center;color:var(--text-muted);margin-top:12px;font-size:13px;font-family:'Times New Roman', Times, serif;}  
+ 
+.home .profile-img {
+  width: 180px;      
+  height: 180px;  
+  border-radius: 50%;
+  object-fit: cover;  
+  border: 5px solid #fff;
+}  
+
+/* ✅ Button style */
+.btn {
+  background: var(--accent);
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+.btn:hover {
+  background: #8e44ad;
+}
+
+  </style>  
+</head>  
+<body><header>  
+ 
+  <a onclick="showSection('home')">Home</a>  
+  <a onclick="showSection('about')">About</a>  
+  <a onclick="showSection('certification')">Certification</a>  
+  <a onclick="showSection('skills')">Skills</a>  
+  <a onclick="showSection('contact')">Contact</a>  
+</header><main>  
+  <section id="home" class="section active home"> <center>
+    <div class="card">  
+    <p>Welcome to my portfolio! I'm <strong>R. Umamaheswari</strong>, </p>  
+      <img src="https://i.ibb.co/gZnKFdg9/496ef2866a80aa3dd882b02550512095.jpg" alt="profile" class="profile-img fuu">
+</center>
+    </div>  
+  </section>  
+
+  <section id="about" class="section about"><center>  
+    <h2>About Me</h2>
+    <div class="card">  
+      <p>Hi, I'm <strong>R. Umamaheswari</strong>. I'm a BCA student with a passion for web development and creative design. Explore my sections to learn more about me, my education, hobbies, and how to get in touch. I design clean, modern websites using HTML, CSS, and JavaScript, focusing on usability and professional aesthetics.</p>  
+    </div>  
+  </section></center>
+
+  <section id="certification" class="section Certification"><center>  
+    <h2>Course Certified</h2>  </center>
+    <div class="certification-cards">  
+      <div class="card"><img src="https://i.ibb.co/4Zhyfg01/images.jpg" alt="images">
+        <p><strong>Bachelor of Computer Applications (BCA)</strong><br/>Department of BCA — Ongoing</p>  
+      </div>  
+      <div class="card2"> <img src="https://i.ibb.co/4Zhyfg01/images.jpg" alt="images">
+        <p><strong>HDCA</strong><br/>Completed course in Hardware and Desktop Computing Applications</p>  
+      </div>  
+    </div>  
+  </section>  
+
+  <section id="skills" class="section skills"><center>
+    <h2>Skills</h2>
+    <div class="card skills-list">
+      <span class="skills">Python</span>
+      <span class="skills">HTML</span>  
+      <span class="skills">SQL</span>  
+      <span class="skills">Photography</span>  
+    </div> </center>
+  </section>  
+ 
+  <section id="contact" class="section contact"> <center>
+    <h2>Contact Me</h2>  
+    <div class="card">  
+      <form onsubmit="handleSubmit(event)">  
+        <label>Name</label>  
+        <input type="text" id="name" required placeholder="Your name">  
+        <label>Email</label>  
+        <input type="email" id="email" required placeholder="you@example.com">  
+        <label>Message</label>  
+        <textarea id="message" rows="4" placeholder="Write a short message"></textarea>  
+        <button class="btn" type="submit">Send</button>  
+      </form>  
+      <footer>© <span id="year"></span> R. Umamaheswari</footer>  
+    </div>  
+  </section>  
+</main><script>
+  document.getElementById('year').textContent = new Date().getFullYear();  
+ 
+  function handleSubmit(e){  
+    e.preventDefault();  
+    const name = document.getElementById('name').value || 'Friend';  
+    alert(`Thanks, ${name}! Your message was received (demo).`);  
+    e.target.reset();  
+  }  
+ 
+  function showSection(id){  
+    document.querySelectorAll('.section').forEach(sec => sec.classList.remove('active'));  
+    document.getElementById(id).classList.add('active');  
+  }  
+</script></body>  
+</html>
